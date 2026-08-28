@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="나무위키 분류 랜덤">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="14" x2="108" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8F8E6"/>
+      <stop offset="1" stop-color="#BEE8B8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2D5731" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path
+    d="M33 43h12.5c10.1 0 17.4 5.2 23.8 14.8l6.2 9.4C81 75.6 86.8 81 96.4 81H102"
+    fill="none"
+    stroke="#2F7D3B"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#shadow)"
+  />
+  <path
+    d="M33 85h12.5c10.2 0 17.7-5.4 24.5-15.8l6-9.2C81.5 51.7 87.2 47 96.4 47H102"
+    fill="none"
+    stroke="#2F7D3B"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#shadow)"
+  />
+  <path
+    d="M92 34l17 13-17 13"
+    fill="none"
+    stroke="#2F7D3B"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M92 68l17 13-17 13"
+    fill="none"
+    stroke="#2F7D3B"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="34" cy="43" r="5" fill="#2F7D3B"/>
+  <circle cx="34" cy="85" r="5" fill="#2F7D3B"/>
+</svg>
